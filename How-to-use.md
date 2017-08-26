@@ -1,4 +1,3 @@
-## How to use
 ### What is the `id` as `{DIV-ID}`?
 If there is more than one widget on a single page, the respective DIV container must be distinguished. This is done through this value.
 
